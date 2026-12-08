@@ -97,3 +97,7 @@ h1{font-size:clamp(28px,6vw,44px);margin:0 0 8px;letter-spacing:-.5px}
   .kotte.hopp{animation:none}
   *{transition:none!important}
 }
+.vuxen{margin:10px auto 0;max-width:34em;text-align:left;font-size:13px;line-height:1.5;color:var(--dämpad)}
+.vuxen summary{cursor:pointer;font-size:14px;color:var(--grön);padding:6px 0}
+.vuxen p{margin:6px 0}
+.vuxen[open]{max-height:38vh;overflow:auto}
