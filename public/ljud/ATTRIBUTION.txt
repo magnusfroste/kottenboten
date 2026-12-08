@@ -1,0 +1,3 @@
+Rösten i Kottenboten är inläst med rösten "omni" via Shipholm (api.shipholm.com).
+Alla repliker är förinspelade mp3-filer i ljud/ – appen använder ingen talsyntes.
+Bilder, ikoner och spelplanen är ritade i kod av Hermes Agent.
