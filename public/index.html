@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kottenboten – programmera en väg till nöten</title>
+<meta name="description" content="Bygg ett program av pilar som styr Kottenboten genom skogen fram till nöten. Teknik åk 4–6.">
+<meta name="theme-color" content="#F2EADB">
+<meta name="skolappar:kotten" content="top-left">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="startskarm" class="start">
+  <div class="startkort">
+    <div id="startkotte" class="kotte-start"></div>
+    <h1>Kottenboten</h1>
+    <p class="ingress">Bygg ett program av pilar. Tryck på <b>Kör</b> och se om Kottenboten hittar fram till nöten.</p>
+    <button id="spela" class="stor" type="button">▶ Spela</button>
+    <p class="larare"><b>Teknik åk 4–6.</b> Lgr22: ”Styrning av egna konstruktioner eller andra föremål med programmering.” Barnet tränar att dela upp en väg i steg, välja riktning och rätta ett program som inte når fram.</p>
+    <p class="liten">Ingen inloggning. Inga annonser. Inga länkar ut.</p>
+  </div>
+</div>
+
+<div id="hud" hidden>
+  <button id="banaKnapp" class="chip" type="button" aria-label="Byt nivå">Nivå 1</button>
+  <div id="prickar" class="prickar" aria-label="Banor i nivån"></div>
+  <div class="hudhoger">
+    <span class="stjarnbox" aria-label="Stjärnor"><span aria-hidden="true">★</span> <span id="stjarnText">0</span></span>
+    <button id="ljud" class="ikonknapp" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+  </div>
+</div>
+
+<main id="spel" hidden>
+  <div class="rad1">
+    <div id="kotte" class="kotte" aria-hidden="true"></div>
+    <p id="fragText" class="frag"></p>
+  </div>
+  <div id="scen"><canvas id="duk" aria-label="Spelplan med Kottenboten, stenar och en nöt"></canvas></div>
+  <p id="svarText" class="svar" role="status" aria-live="polite"></p>
+  <div id="program" class="program" aria-label="Ditt program"></div>
+  <div id="kontroller">
+    <div id="palett" class="palett"></div>
+    <button id="rensaKnapp" class="knapp rensa" type="button" aria-label="Rensa programmet">↺</button>
+    <button id="korKnapp" class="knapp kor" type="button">▶ Kör</button>
+  </div>
+</main>
+
+<div id="ruta" class="ruta" hidden>
+  <div class="rutakort">
+    <div id="rutaKotte" class="kotte-start"></div>
+    <h2 id="rutaText">Nivån är klar!</h2>
+    <p id="rutaSiffra">Du har 0 av 15 stjärnor</p>
+    <button id="rutaKnapp" class="stor" type="button">▶</button>
+  </div>
+</div>
+
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
